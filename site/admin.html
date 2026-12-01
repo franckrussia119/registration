@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin – Deux cœurs, un projet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<style>
+:root{
+  --ivory:#fbf7f0; --cream:#f4ecdf; --white:#ffffff;
+  --gold:#b08a4f; --gold-dark:#8a6a35; --green:#2f7a3b; --green-soft:#e7f1e3;
+  --ink:#2b2622; --muted:#6f655b; --line:#e6dccb; --error:#b3261e;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Lato',system-ui,sans-serif;font-size:15px;line-height:1.5}
+h1,h2{font-family:'Cormorant Garamond',serif;margin:0}
+h1{font-size:1.9rem}
+h2{font-size:1.45rem;margin-bottom:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+button,input,select{font:inherit}
+.btn{background:var(--green);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+.btn.sec{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.6;cursor:wait}
+
+/* Connexion */
+#login{max-width:380px;margin:12vh auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+#login h1{text-align:center;margin-bottom:4px}
+#login p{color:var(--muted);text-align:center;margin:0 0 18px}
+#login input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
+#login .btn{width:100%}
+.err{color:var(--error);min-height:1.4em;margin-top:10px;text-align:center}
+
+/* Tableau de bord */
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:18px}
+header .meta{color:var(--muted);font-size:.9rem}
+header .actions{display:flex;gap:8px;flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+.tile{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tile .lbl{color:var(--muted);font-size:.85rem}
+.tile .val{font-size:2rem;font-weight:700;line-height:1.1;margin-top:4px}
+.tile .sub{color:var(--muted);font-size:.8rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px}
+
+/* Barres horizontales (une seule série, une seule couleur) */
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:150px 1fr 44px;gap:10px;align-items:center}
+.bar .name{font-size:.9rem}
+.bar .track{height:14px;background:var(--cream);border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:var(--green);border-radius:0 4px 4px 0;min-width:2px}
+.bar .n{text-align:right;font-weight:700}
+
+/* Inscriptions par jour : colonnes */
+.cols{display:flex;align-items:flex-end;gap:2px;height:140px;border-bottom:1px solid var(--line);padding-top:6px;overflow-x:auto}
+.col{flex:1 0 14px;display:flex;align-items:flex-end;height:100%;cursor:default}
+.col span{display:block;width:100%;background:var(--green);border-radius:4px 4px 0 0;min-height:2px}
+.col:hover span{background:var(--gold-dark)}
+.colaxis{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem;margin-top:4px}
+.empty{color:var(--muted);font-style:italic}
+
+/* Filtres + tableau */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.filters input,.filters select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.filters input{flex:1 1 220px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--cream);position:sticky;top:0;font-weight:700;white-space:nowrap}
+td.q{max-width:340px}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.8rem;background:var(--green-soft);color:var(--green);font-weight:700}
+.pill.no{background:var(--cream);color:var(--muted);font-weight:400}
+.count{color:var(--muted);font-size:.85rem;margin:8px 0 0}
+.qlist{list-style:none;margin:0;padding:0}
+.qlist li{border-bottom:1px solid var(--line);padding:10px 0}
+.qlist li:last-child{border-bottom:0}
+.qlist .who{color:var(--muted);font-size:.82rem;margin-top:2px}
+.done{color:var(--green);font-weight:700}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:.8rem;padding:4px 8px;border-radius:6px;display:none;z-index:9}
+</style>
+</head>
+<body>
+
+<section id="login">
+  <h1>Espace admin</h1>
+  <p>Deux cœurs, un projet</p>
+  <form id="loginForm">
+    <input type="password" id="mdp" placeholder="Mot de passe" autocomplete="current-password" required>
+    <button class="btn" id="loginBtn">Se connecter</button>
+  </form>
+  <div class="err" id="loginErr"></div>
+</section>
+
+<div class="wrap" id="app" hidden>
+  <header>
+    <div>
+      <h1>Deux cœurs, un projet : inscriptions</h1>
+      <div class="meta" id="maj"></div>
+    </div>
+    <div class="actions">
+      <button class="btn sec" id="refresh">Actualiser</button>
+      <button class="btn sec" id="csv">Exporter (CSV)</button>
+      <button class="btn sec" id="logout">Se déconnecter</button>
+    </div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid2">
+    <div class="card"><h2>Par statut</h2><div class="bars" id="byStatus"></div></div>
+    <div class="card"><h2>Par soirée</h2><div class="bars" id="byDay"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px">
+    <h2>Inscriptions reçues par jour</h2>
+    <div id="timeline"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px">
+    <h2>Liste des inscrits</h2>
+    <div class="filters">
+      <input type="search" id="search" placeholder="Rechercher un nom, un téléphone, un e-mail…">
+      <select id="fStatut">
+        <option value="">Tous les statuts</option>
+        <option>Célibataire</option><option>Fiancé(e)</option><option>Jeune</option>
+      </select>
+      <select id="fJour">
+        <option value="">Toutes les soirées</option>
+        <option value="1">Jour 1 (Séminaire)</option>
+        <option value="2">Jour 2 (Talk-show)</option>
+        <option value="12">Les deux soirées</option>
+      </select>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Date</th><th>Nom et prénom</th><th>Téléphone</th><th>E-mail</th><th>Statut</th><th>Jour 1</th><th>Jour 2</th><th>Question</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="count" id="count"></p>
+  </div>
+
+  <div class="card">
+    <h2>Questions pour les couples</h2>
+    <ul class="qlist" id="questions"></ul>
+  </div>
+</div>
+
+<div id="tip"></div>
+
+<script>
+const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || "";
+const $ = id => document.getElementById(id);
+let DATA = null;
+
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate = iso => { if (!iso) return ''; const [d, t] = iso.split('T'); const [y, m, j] = d.split('-'); return `${j}/${m}/${y}${t ? ' ' + t : ''}`; };
+const pct = (n, tot) => tot ? Math.round(n * 100 / tot) + ' %' : '0 %';
+
+async function charger(mdp) {
+  if (!SCRIPT_URL) throw new Error('SCRIPT_URL n’est pas configurée (variable d’environnement dans Coolify).');
+  const res = await fetch(SCRIPT_URL, { method: 'POST', body: new URLSearchParams({ action: 'admin', motdepasse: mdp }) });
+  const json = await res.json();
+  if (!json.ok) throw new Error(json.erreur || 'Erreur inconnue.');
+  return json;
+}
+
+async function connexion(mdp, silencieux) {
+  $('loginBtn').disabled = true; $('loginErr').textContent = '';
+  try {
+    DATA = await charger(mdp);
+    sessionStorage.setItem('dc_admin', mdp);
+    $('login').hidden = true; $('app').hidden = false;
+    afficher();
+  } catch (e) {
+    sessionStorage.removeItem('dc_admin');
+    $('login').hidden = false; $('app').hidden = true;
+    if (!silencieux) $('loginErr').textContent = e.message;
+  } finally { $('loginBtn').disabled = false; }
+}
+
+function barres(el, items, total) {
+  const max = Math.max(1, ...items.map(i => i[1]));
+  el.innerHTML = items.map(([nom, n]) =>
+    `<div class="bar" data-tip="${esc(nom)} : ${n} (${pct(n, total)})"><span class="name">${esc(nom)}</span>
+      <div class="track"><div class="fill" style="width:${n / max * 100}%"></div></div><span class="n">${n}</span></div>`).join('');
+}
+
+function afficher() {
+  const I = DATA.inscrits, Q = DATA.questions, tot = I.length;
+  const c = f => I.filter(f).length;
+  const j1 = c(i => i.jour1), j2 = c(i => i.jour2), deux = c(i => i.jour1 && i.jour2);
+  const traitees = Q.filter(q => q.traitee).length;
+  $('maj').textContent = 'Données à jour : ' + fmtDate(DATA.maj);
+
+  const tiles = [
+    ['Total des inscrits', tot, ''],
+    ['Jour 1 · Séminaire', j1, 'ven. 11 déc. · ' + pct(j1, tot)],
+    ['Jour 2 · Talk-show', j2, 'sam. 12 déc. · ' + pct(j2, tot)],
+    ['Aux deux soirées', deux, pct(deux, tot)],
+    ['Questions reçues', Q.length, traitees + ' traitée(s)'],
+  ];
+  $('tiles').innerHTML = tiles.map(([l, v, s]) => `<div class="tile"><div class="lbl">${l}</div><div class="val">${v}</div><div class="sub">${s}</div></div>`).join('');
+
+  barres($('byStatus'), [['Célibataires', c(i => i.statut === 'Célibataire')], ['Fiancé(e)s', c(i => i.statut === 'Fiancé(e)')], ['Jeunes', c(i => i.statut === 'Jeune')]], tot);
+  barres($('byDay'), [['Jour 1 seulement', c(i => i.jour1 && !i.jour2)], ['Jour 2 seulement', c(i => i.jour2 && !i.jour1)], ['Les deux soirées', deux]], tot);
+
+  // Inscriptions par jour
+  const parJour = {};
+  I.forEach(i => { const d = (i.date || '').slice(0, 10); if (d) parJour[d] = (parJour[d] || 0) + 1; });
+  const jours = Object.keys(parJour).sort();
+  if (!jours.length) { $('timeline').innerHTML = '<p class="empty">Aucune inscription pour le moment.</p>'; }
+  else {
+    // remplit les jours sans inscription
+    const tous = []; const d = new Date(jours[0] + 'T12:00'), fin = new Date(jours[jours.length - 1] + 'T12:00');
+    for (; d <= fin; d.setDate(d.getDate() + 1)) tous.push(d.toISOString().slice(0, 10));
+    const max = Math.max(...Object.values(parJour));
+    $('timeline').innerHTML = `<div class="cols">${tous.map(k => { const n = parJour[k] || 0;
+      return `<div class="col" data-tip="${fmtDate(k)} : ${n} inscription(s)"><span style="height:${n / max * 100}%"></span></div>`; }).join('')}</div>
+      <div class="colaxis"><span>${fmtDate(tous[0])}</span><span>max ${max} / jour</span><span>${fmtDate(tous[tous.length - 1])}</span></div>`;
+  }
+
+  // Questions
+  $('questions').innerHTML = Q.length ? Q.slice().reverse().map(q =>
+    `<li>${esc(q.question)}<div class="who">${esc(q.auteur)} · ${esc(q.statut)} · ${fmtDate(q.date)}${q.traitee ? ' · <span class="done">✓ traitée</span>' : ''}</div></li>`).join('')
+    : '<li class="empty">Aucune question pour le moment.</li>';
+
+  tableau();
+}
+
+function filtres() {
+  const s = $('search').value.trim().toLowerCase(), st = $('fStatut').value, j = $('fJour').value;
+  return DATA.inscrits.filter(i =>
+    (!s || [i.nom, i.telephone, i.email].join(' ').toLowerCase().includes(s)) &&
+    (!st || i.statut === st) &&
+    (!j || (j === '1' && i.jour1) || (j === '2' && i.jour2) || (j === '12' && i.jour1 && i.jour2)));
+}
+
+function tableau() {
+  const L = filtres().slice().reverse();
+  const oui = b => b ? '<span class="pill">Oui</span>' : '<span class="pill no">Non</span>';
+  $('rows').innerHTML = L.map(i => `<tr><td>${fmtDate(i.date)}</td><td>${esc(i.nom)}</td>
+    <td><a href="tel:${esc(i.telephone)}">${esc(i.telephone)}</a></td><td>${esc(i.email)}</td><td>${esc(i.statut)}</td>
+    <td>${oui(i.jour1)}</td><td>${oui(i.jour2)}</td><td class="q">${esc(i.question)}</td></tr>`).join('');
+  $('count').textContent = `${L.length} inscrit(s) affiché(s) sur ${DATA.inscrits.length}`;
+}
+
+function exporterCsv() {
+  const cols = ['Date', 'Nom et prénom', 'Téléphone', 'E-mail', 'Statut', 'Jour 1', 'Jour 2', 'Question', 'Question anonyme'];
+  const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+  const lignes = filtres().map(i => [fmtDate(i.date), i.nom, i.telephone, i.email, i.statut, i.jour1 ? 'Oui' : 'Non', i.jour2 ? 'Oui' : 'Non', i.question, i.anonyme ? 'Oui' : 'Non'].map(q).join(';'));
+  const blob = new Blob(['﻿' + [cols.map(q).join(';')].concat(lignes).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'inscrits-deux-coeurs.csv'; a.click();
+}
+
+// Info-bulles
+document.addEventListener('mousemove', e => {
+  const t = e.target.closest('[data-tip]'), tip = $('tip');
+  if (!t) { tip.style.display = 'none'; return; }
+  tip.textContent = t.dataset.tip; tip.style.display = 'block';
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + 'px'; tip.style.top = (e.clientY + 14) + 'px';
+});
+
+$('loginForm').addEventListener('submit', e => { e.preventDefault(); connexion($('mdp').value); });
+$('refresh').addEventListener('click', async () => {
+  const b = $('refresh'); b.disabled = true; b.textContent = 'Actualisation…';
+  await connexion(sessionStorage.getItem('dc_admin') || '');
+  b.disabled = false; b.textContent = 'Actualiser';
+});
+$('logout').addEventListener('click', () => { sessionStorage.removeItem('dc_admin'); DATA = null; $('mdp').value = ''; $('app').hidden = true; $('login').hidden = false; });
+$('csv').addEventListener('click', exporterCsv);
+['search', 'fStatut', 'fJour'].forEach(id => $(id).addEventListener('input', tableau));
+
+const memo = sessionStorage.getItem('dc_admin');
+if (memo) connexion(memo, true);
+</script>
+</body>
+</html>
