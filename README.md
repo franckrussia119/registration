@@ -1,9 +1,10 @@
 # Deux cœurs, un projet
 
 Page d’inscription au séminaire et au talk-show pour célibataires, fiancé(e)s et jeunes.
-Paroisse EEC de Bonamoutongo, 11 et 12 décembre, 18h à 20h.
+Paroisse EEC de Bonamoutongo, vendredi 11 décembre, 18h à 20h (séminaire puis talk-show, le même soir).
 
-- `site/index.html` : la page d’inscription publique
+- `site/index.html` : la page d’inscription publique (sections claires et sombres, animations, compte à rebours)
+- `site/images/` : les photos et le logo
 - `site/admin.html` : la page admin (liste des inscrits et statistiques), protégée par mot de passe
 - `site/config.js` : contient l’adresse du script Google (remplie automatiquement par Coolify)
 - `apps-script/Code.gs` : le script Google qui enregistre les inscriptions dans une feuille Google Sheets et fournit les données à la page admin
@@ -15,7 +16,7 @@ Paroisse EEC de Bonamoutongo, 11 et 12 décembre, 18h à 20h.
 2. Collez tout le contenu de `apps-script/Code.gs` et enregistrez.
 3. Choisissez la fonction `installer` et cliquez sur **Exécuter**. Acceptez les autorisations.
    Cela crée les onglets : Tableau de bord, Toutes les inscriptions, Célibataires, Fiancé(e)s, Jeunes,
-   Jour 1 - Séminaire, Jour 2 - Talk-show, Questions aux couples.
+   Questions aux couples.
 4. **Déployer → Nouveau déploiement → Application Web**.
    Exécuter en tant que : **Moi**. Accès : **Tout le monde**. Copiez l’URL qui se termine par `/exec`.
 5. Revenez sur la feuille Google et rechargez-la (F5). Un menu **Deux cœurs** apparaît.
@@ -51,10 +52,10 @@ Allez sur `https://votre-domaine/admin.html` et entrez le mot de passe défini �
 
 Vous y trouvez :
 
-- le total des inscrits, les inscrits au Jour 1 (séminaire), au Jour 2 (talk-show) et aux deux soirées ;
-- la répartition par statut (célibataires, fiancé(e)s, jeunes) et par soirée ;
+- le total des inscrits ;
+- la répartition par statut (célibataires, fiancé(e)s, jeunes) ;
 - le nombre d’inscriptions reçues chaque jour ;
-- la liste complète des inscrits, avec recherche, filtres par statut et par soirée, et export CSV (ouvrable dans Excel) ;
+- la liste complète des inscrits, avec recherche, filtre par statut et export CSV (ouvrable dans Excel) ;
 - les questions posées pour les couples, avec celles déjà cochées « traitée » dans la feuille Google.
 
 Le bouton **Actualiser** recharge les dernières inscriptions. Le mot de passe reste en mémoire
@@ -74,3 +75,9 @@ docker run --rm -p 8080:80 -e SCRIPT_URL="https://script.google.com/macros/s/XXX
 ```
 
 Puis ouvrez http://localhost:8080 (et http://localhost:8080/admin.html pour l’admin).
+
+## Modifier la date ou l’heure
+
+La date (vendredi 11 décembre) et l’heure (18h – 20h) sont écrites dans `site/index.html`.
+Le compte à rebours utilise la ligne `const EVENT_START = new Date('2026-12-11T18:00:00+01:00');`
+en bas du fichier : changez-la aussi si l’heure de début change.

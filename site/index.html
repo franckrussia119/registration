@@ -3,365 +3,671 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deux cœurs, un projet – Célibataire et toujours seul(e) ?</title>
-<meta name="description" content="Séminaire et talk-show pour célibataires et jeunes en préparation au mariage. 11 et 12 décembre, 18h–20h, Paroisse EEC Bonamoutongo. Entrée gratuite.">
+<title>Deux cœurs, un projet – Séminaire &amp; Talk-show · EEC Bonamoutongo</title>
+<meta name="description" content="Séminaire et talk-show pour célibataires, fiancé(e)s et jeunes en préparation au mariage. vendredi 11 décembre, 18h–20h, Paroisse EEC Bonamoutongo. Entrée gratuite.">
+<meta name="theme-color" content="#160f1c">
 <meta property="og:title" content="Deux cœurs, un projet – Séminaire & Talk-show">
-<meta property="og:description" content="11 & 12 décembre, 18h–20h · Paroisse EEC Bonamoutongo · Entrée gratuite. Inscris-toi !">
+<meta property="og:description" content="Vendredi 11 décembre, 18h–20h · Paroisse EEC Bonamoutongo · Entrée gratuite. Inscris-toi !">
+<meta property="og:image" content="images/couple-bague.jpg">
+<link rel="icon" href="images/logo-eec.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ivory:#fbf7f0; --cream:#f4ecdf; --white:#ffffff;
-  --gold:#b08a4f; --gold-light:#d9bf8c; --gold-dark:#8a6a35;
-  --green:#2f7a3b; --green-soft:#e7f1e3; --yellow:#f3d64a;
-  --ink:#2b2622; --muted:#6f655b; --line:#e6dccb; --error:#b3261e;
+  --night:#160f1c; --night-2:#21172a; --night-3:#2d2037;
+  --ivory:#fbf7f0; --cream:#f4ecdf; --white:#fff;
+  --gold:#d4a95a; --gold-2:#b08a4f; --gold-3:#8a6a35; --rose:#e48a8f; --rose-2:#c8606a;
+  --green:#2f7a3b; --green-soft:#e7f1e3;
+  --ink:#231b26; --muted:#6c6270; --line:#e8ddcc; --error:#c0392b;
+  --grad:linear-gradient(120deg,#f0c97a 0%,#d4a95a 35%,#e48a8f 100%);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --radius:22px; --shadow:0 24px 60px -24px rgba(22,15,28,.35);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Lato',system-ui,sans-serif;font-size:17px;line-height:1.6}
-img{max-width:100%}
-.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.ic{width:1.1em;height:1.1em;flex:none;vertical-align:-.18em}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2)}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--gold)}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin:12px 0 18px;letter-spacing:-.01em}
+.section{padding:110px 0;position:relative}
+.dark{background:var(--night);color:#efe7f3}
+.dark p{color:#cfc3d6}
+.center{text-align:center}
+.center .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
 
-/* HERO */
-.hero{position:relative;text-align:center;padding:42px 18px 70px;overflow:hidden;
-  background:
-    radial-gradient(circle at 15% 10%, rgba(243,214,74,.18), transparent 40%),
-    radial-gradient(circle at 85% 90%, rgba(47,122,59,.12), transparent 45%),
-    linear-gradient(180deg,#fffdf8 0%, var(--cream) 100%);
-  border-bottom:1px solid var(--line)}
-.hero::before,.hero::after{content:"";position:absolute;width:260px;height:260px;border:1px solid var(--gold-light);border-radius:50%;opacity:.55}
-.hero::before{top:-90px;left:-90px}
-.hero::after{bottom:-110px;right:-80px}
-.logo{width:104px;height:104px;border-radius:50%;background:#fff;padding:10px;box-shadow:0 0 0 2px var(--gold-light),0 8px 24px rgba(138,106,53,.18);object-fit:contain}
-.church{margin:12px 0 0;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark)}
-.kicker{font-family:'Great Vibes',cursive;color:var(--green);font-size:2rem;margin:26px 0 0;line-height:1}
-h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(2.6rem,9vw,4.6rem);line-height:1.02;margin:6px 0 8px;color:var(--ink)}
-h1 .q{color:var(--gold)}
-.subtitle{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,4vw,1.55rem);color:var(--muted);margin:0 auto;max-width:600px;font-style:italic}
-.rings{display:block;margin:20px auto 0;width:84px;height:40px}
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0 0;padding:0;list-style:none}
-.facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.95rem;box-shadow:0 2px 8px rgba(0,0,0,.03)}
-.facts b{color:var(--green)}
-.cta{display:inline-block;margin-top:28px;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-dark) 100%);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem;padding:15px 34px;border-radius:999px;box-shadow:0 8px 22px rgba(138,106,53,.35);border:0;cursor:pointer;font-family:inherit}
-.cta:hover{filter:brightness(1.06)}
-.free{display:block;margin-top:10px;font-size:.88rem;color:var(--muted)}
+/* Boutons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;justify-content:center;border:0;cursor:pointer;font:700 .92rem/1 var(--sans);letter-spacing:.04em;text-decoration:none;padding:17px 30px;border-radius:999px;transition:transform .25s,box-shadow .25s;overflow:hidden}
+.btn-primary{background:var(--grad);color:#2a1a1f;box-shadow:0 14px 34px -12px rgba(228,138,143,.65)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s ease-in-out infinite}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 20px 40px -12px rgba(228,138,143,.75)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 
-/* SECTIONS */
-section{padding:56px 0}
-.ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin-bottom:10px}
-.ornament::before,.ornament::after{content:"";height:1px;width:60px;background:var(--gold-light)}
-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,6vw,2.6rem);text-align:center;margin:0 0 22px;line-height:1.1}
-.vision p{max-width:680px;margin:0 auto 16px}
-.vision .lead{font-family:'Cormorant Garamond',serif;font-size:1.45rem;line-height:1.4;text-align:center;color:var(--gold-dark);font-style:italic}
-.questions{max-width:640px;margin:22px auto;padding:0;list-style:none}
-.questions li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed var(--line);font-style:italic}
-.questions li::before{content:"?";position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--green-soft);color:var(--green);font-weight:700;font-style:normal;display:grid;place-items:center;font-size:.85rem}
-.verse{max-width:620px;margin:30px auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-style:italic;color:var(--ink);padding:22px;border-top:1px solid var(--gold-light);border-bottom:1px solid var(--gold-light)}
-.verse cite{display:block;margin-top:6px;font-style:normal;font-family:'Lato',sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
+/* En-tête */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+.nav.scrolled{background:rgba(22,15,28,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6);padding:10px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:46px;height:46px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}
+.brand b{font-family:var(--serif);font-size:1.35rem;line-height:1;display:block}
+.brand small{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.menu{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.menu a{color:#e9dfee;text-decoration:none;font-weight:600;font-size:.92rem;position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--grad);transition:right .3s}
+.menu a:hover::after{right:0}
+.nav .btn{padding:12px 22px;font-size:.82rem}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media (max-width:960px){
+  .menu{position:fixed;inset:70px 16px auto;flex-direction:column;gap:0;background:var(--night-2);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:10px;transform:translateY(-12px);opacity:0;pointer-events:none;transition:.25s}
+  .menu.open{transform:none;opacity:1;pointer-events:auto}
+  .menu a{display:block;padding:14px 16px}
+  .burger{display:block}
+  .nav .btn{display:none}
+}
 
-.program{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.days{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.day{border:1px solid var(--line);border-radius:18px;padding:26px 22px;background:linear-gradient(180deg,#fffdf9,#fbf6ec);position:relative}
-.day .num{font-family:'Great Vibes',cursive;font-size:1.9rem;color:var(--gold)}
-.day h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:2px 0 4px;line-height:1.15}
-.day .when{font-weight:700;color:var(--green);font-size:.95rem;margin-bottom:12px}
-.day ul{margin:0;padding-left:18px;color:var(--muted);font-size:.97rem}
-.day li{margin:3px 0}
-.place{margin:26px auto 0;text-align:center;max-width:600px}
-.place a{color:var(--green);font-weight:700}
+/* Hero */
+.hero{position:relative;background:var(--night);color:#fff;padding:150px 0 90px;overflow:hidden;isolation:isolate}
+.hero .blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;z-index:-1;animation:drift 16s ease-in-out infinite alternate}
+.hero .b1{width:520px;height:520px;background:#7b3b66;top:-160px;left:-120px}
+.hero .b2{width:460px;height:460px;background:#a0773a;bottom:-180px;right:-80px;animation-delay:-6s}
+.hero .b3{width:300px;height:300px;background:#c8606a;top:40%;left:45%;opacity:.25;animation-delay:-10s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.12)}}
+.hero .grid-lines{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero .church{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#cbb9d4;margin:0 0 18px}
+.hero .kicker{font-family:'Great Vibes',cursive;font-size:2.4rem;line-height:1;color:var(--gold);margin:0}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3.2rem,8.4vw,6.6rem);line-height:.95;margin:8px 0 22px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;font-weight:600}
+.hero .subtitle{font-size:1.12rem;color:#d9cde0;max-width:560px;margin:0 0 12px}
+.hero .tagline{font-family:var(--serif);font-style:italic;font-size:1.45rem;color:#fff;margin:0 0 30px;max-width:560px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.facts{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:36px 0 0}
+.facts li{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:.9rem;color:#eee3f2}
+.facts .ic{color:var(--gold)}
 
-/* FORM */
-.form-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 26px;box-shadow:0 14px 40px rgba(138,106,53,.10);max-width:640px;margin:0 auto}
-.intro{text-align:center;color:var(--muted);margin:-8px auto 24px;max-width:520px}
-.field{margin-bottom:20px}
-label.lbl,legend{display:block;font-weight:700;margin-bottom:7px;font-size:.97rem;padding:0}
-.req{color:var(--gold-dark)}
-.hint{font-weight:400;color:var(--muted);font-size:.86rem}
-input[type=text],input[type=tel],input[type=email],textarea{width:100%;padding:13px 14px;border:1px solid #d8ccb7;border-radius:12px;font:inherit;background:var(--ivory);color:var(--ink);transition:border .2s, box-shadow .2s}
-input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,138,79,.18);background:#fff}
+.hero-visual{position:relative;justify-self:center;width:min(440px,100%)}
+.arch{position:relative;border-radius:240px 240px 26px 26px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.14)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:slowzoom 18s ease-in-out infinite alternate}
+@keyframes slowzoom{to{transform:scale(1.16)}}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(22,15,28,.75))}
+.ring{position:absolute;inset:-18px;border-radius:260px 260px 40px 40px;border:1px dashed rgba(212,169,90,.45);z-index:-1;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.025);opacity:.6}}
+.float-card{position:absolute;background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;animation:floaty 5s ease-in-out infinite}
+.float-card .badge{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--grad);color:#2a1a1f;font-weight:800}
+.float-card b{display:block;font-size:.95rem;line-height:1.2}
+.float-card small{color:var(--muted);font-size:.78rem}
+.fc1{left:-48px;top:18%}
+.fc2{right:-36px;bottom:14%;animation-delay:-2.5s}
+@keyframes floaty{50%{transform:translateY(-12px)}}
+.hearts{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.hearts span{position:absolute;bottom:-40px;color:var(--rose);opacity:.0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.55}100%{transform:translateY(-110vh) scale(1.1);opacity:0}}
+@media (max-width:960px){
+  .hero{padding:120px 0 70px}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .hero-visual{width:min(340px,82%)}
+  .fc1{left:-34px}.fc2{right:-26px}
+}
+
+/* Bandeau défilant */
+.ticker{background:var(--grad);color:#2a1a1f;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--serif);font-size:1.5rem;font-weight:700;font-style:italic}
+.ticker .track{display:inline-flex;gap:48px;animation:marquee 32s linear infinite;padding-left:48px}
+.ticker span{display:inline-flex;align-items:center;gap:48px}
+.ticker span::after{content:"❤";font-style:normal;font-size:.9rem;opacity:.7}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Chiffres + compte à rebours */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-1px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center;transition:transform .3s,box-shadow .3s}
+.stat:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.stat .n{font-family:var(--serif);font-size:3.2rem;font-weight:700;line-height:1}
+.stat p{margin:8px 0 0;color:var(--muted);font-size:.92rem}
+.countdown-box{margin-top:34px;background:var(--night);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;position:relative;overflow:hidden}
+.countdown-box::before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:#7b3b66;filter:blur(90px);opacity:.5;right:-120px;top:-180px}
+.countdown-box h3{font-family:var(--serif);font-size:2rem;margin:4px 0 0;line-height:1.1}
+.countdown-box p{margin:6px 0 0;color:#cfc3d6}
+.cd{display:flex;gap:12px;position:relative}
+.cd div{width:96px;padding:16px 0;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);text-align:center}
+.cd b{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1}
+.cd small{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .countdown-box{grid-template-columns:1fr;text-align:center;padding:28px 18px}
+  .cd{justify-content:center}.cd div{width:72px}.cd b{font-size:2rem}
+}
+
+/* Vision */
+.vision-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.collage{position:relative;height:560px}
+.collage img{position:absolute;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.collage .c1{width:68%;height:78%;left:0;top:0}
+.collage .c2{width:52%;height:52%;right:0;bottom:0;border:8px solid var(--ivory)}
+.collage .stamp{position:absolute;left:44%;top:46%;width:118px;height:118px;border-radius:50%;background:var(--night);color:var(--gold);display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:1rem;line-height:1.1;font-weight:700;box-shadow:var(--shadow)}
+.collage .stamp svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lead{font-family:var(--serif);font-size:1.6rem;line-height:1.35;font-style:italic;color:var(--gold-3);margin:0 0 18px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;padding:0;margin:22px 0}
+.qgrid li{display:flex;gap:10px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:.93rem;line-height:1.45;transition:border-color .25s,transform .25s}
+.qgrid li:hover{border-color:var(--gold);transform:translateY(-3px)}
+.qgrid li::before{content:"?";flex:none;width:26px;height:26px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:.85rem;color:#2a1a1f}
+.verse{margin:34px 0 0;padding:26px 30px;border-radius:var(--radius);background:var(--night);color:#fff;font-family:var(--serif);font-size:1.5rem;font-style:italic;line-height:1.35;position:relative}
+.verse::before{content:"“";position:absolute;right:22px;top:-18px;font-size:6rem;line-height:1;color:var(--gold);opacity:.5}
+.verse cite{display:block;margin-top:8px;font:700 .78rem var(--sans);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--gold)}
+@media (max-width:960px){
+  .vision-grid{grid-template-columns:1fr;gap:40px}
+  .collage{height:420px;max-width:520px;margin:0 auto;width:100%}
+  .qgrid{grid-template-columns:1fr}
+}
+
+/* Programme (sombre) */
+.tabs{display:inline-flex;gap:8px;padding:6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);margin:10px 0 44px}
+.tab{border:0;cursor:pointer;background:transparent;color:#d9cde0;font:700 .92rem var(--sans);padding:14px 24px;border-radius:999px;transition:.25s;text-align:left;line-height:1.25}
+.tab small{display:block;font-weight:500;font-size:.75rem;opacity:.8}
+.tab.active{background:var(--grad);color:#2a1a1f}
+.panel{display:none}
+.panel.active{display:block;animation:fadeup .6s both}
+@keyframes fadeup{from{opacity:0;transform:translateY(20px)}}
+.dayline{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:18px;margin-bottom:26px}
+.dayline h3{font-family:var(--serif);font-size:2.3rem;margin:0;line-height:1.1;color:#fff}
+.dayline .when{display:flex;gap:16px;color:var(--gold);font-weight:600;font-size:.95rem}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.module{background:var(--night-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.module:hover{transform:translateY(-8px);border-color:rgba(212,169,90,.5)}
+.module .ph{position:relative;aspect-ratio:16/11;overflow:hidden}
+.module .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.module:hover .ph img{transform:scale(1.08)}
+.module .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,var(--night-2))}
+.module .num{position:absolute;left:18px;top:16px;z-index:1;font:800 .72rem var(--sans);letter-spacing:.18em;text-transform:uppercase;background:rgba(22,15,28,.7);backdrop-filter:blur(6px);color:var(--gold);padding:7px 12px;border-radius:999px;border:1px solid rgba(212,169,90,.35)}
+.module .body{padding:6px 24px 26px}
+.module h4{font-family:var(--serif);font-size:1.6rem;line-height:1.15;margin:0 0 12px;color:#fff}
+.module ul{margin:0;padding:0;list-style:none}
+.module li{position:relative;padding-left:22px;margin:7px 0;color:#cfc3d6;font-size:.93rem;line-height:1.5}
+.module li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.module.wide{grid-column:span 3;display:grid;grid-template-columns:1fr 1.2fr}
+.module.wide .ph{aspect-ratio:auto;min-height:100%}
+.module.wide>.ph:not(.beforeafter){min-height:320px}
+.module.wide>.ph:not(.beforeafter) img{position:absolute;inset:0}
+.module.span2{grid-column:span 2}
+.module.span2 .ph{aspect-ratio:21/9}
+.module.wide .ph::after{background:linear-gradient(90deg,transparent 60%,var(--night-2))}
+.module.wide .body{padding:34px 34px 34px 10px}
+.beforeafter{display:grid;grid-template-columns:1fr 1fr;height:100%;min-height:340px}
+.beforeafter figure{margin:0;position:relative;overflow:hidden}
+.beforeafter img{width:100%;height:100%;object-fit:cover}
+.beforeafter figcaption{position:absolute;left:12px;right:12px;bottom:14px;z-index:1;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.beforeafter .sad img{filter:grayscale(1) brightness(.75)}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.twocol>div{border-radius:16px;padding:16px 18px}
+.twocol h5{margin:0 0 6px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.twocol .bad{background:rgba(200,96,106,.1);border:1px solid rgba(200,96,106,.3)}.twocol .bad h5{color:#f0a3a8}
+.twocol .good{background:rgba(212,169,90,.1);border:1px solid rgba(212,169,90,.3)}.twocol .good h5{color:var(--gold)}
+.twocol li{font-size:.88rem;margin:6px 0}
+.talk{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.talk .mic{border-radius:var(--radius);background:radial-gradient(circle at 30% 20%,#4a2b45,var(--night-2));border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;padding:40px;min-height:340px;position:relative;overflow:hidden}
+.talk .mic svg{width:min(260px,70%);animation:floaty 5s ease-in-out infinite}
+.talk .mic .wave{position:absolute;width:220px;height:220px;border-radius:50%;border:1px solid rgba(212,169,90,.4);animation:pulse 3s ease-out infinite}
+.talk .mic .wave:nth-child(2){animation-delay:1s}.talk .mic .wave:nth-child(3){animation-delay:2s}
+@keyframes pulse{from{transform:scale(.6);opacity:1}to{transform:scale(1.9);opacity:0}}
+.talk .points{display:grid;gap:14px}
+.talk .pt{display:flex;gap:16px;align-items:flex-start;background:var(--night-2);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:20px 22px;transition:transform .3s,border-color .3s}
+.talk .pt:hover{transform:translateX(6px);border-color:rgba(212,169,90,.5)}
+.talk .pt .i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:#2a1a1f}
+.talk .pt p{margin:0;color:#eee3f2}
+@media (max-width:960px){
+  .modules{grid-template-columns:1fr 1fr}
+  .module.wide{grid-column:span 2;grid-template-columns:1fr}
+  .module.wide .ph{aspect-ratio:16/10}
+  .module.wide .ph::after{background:linear-gradient(180deg,transparent 50%,var(--night-2))}
+  .module.wide .body{padding:6px 24px 26px}
+  .beforeafter{min-height:300px}
+  .talk{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .modules{grid-template-columns:1fr}
+  .module.wide,.module.span2{grid-column:auto}
+  .module.span2 .ph{aspect-ratio:16/11}
+  .twocol{grid-template-columns:1fr}
+  .tabs{display:flex}.tab{flex:1;padding:12px 14px;text-align:center}
+}
+
+/* Galerie défilante */
+.gallery{padding:0 0 110px;background:var(--night);overflow:hidden}
+.gallery .row{display:flex;gap:18px;width:max-content;animation:marquee 60s linear infinite}
+.gallery:hover .row{animation-play-state:paused}
+.gallery img{width:260px;height:340px;object-fit:cover;border-radius:20px;filter:saturate(.9);transition:filter .3s,transform .3s}
+.gallery img:hover{filter:none;transform:scale(1.03)}
+
+/* Pour qui */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.who .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.who .card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.who .card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.who .card:hover::before{transform:scaleX(1)}
+.who .ico{width:60px;height:60px;border-radius:18px;background:var(--cream);display:grid;place-items:center;color:var(--gold-3);margin-bottom:18px}
+.who h3{font-family:var(--serif);font-size:1.7rem;margin:0 0 8px}
+.who p{margin:0;color:var(--muted);font-size:.95rem}
+.who .free{font-size:.82rem;font-weight:700;color:var(--green);margin-top:14px;display:flex;align-items:center;gap:8px}
+@media (max-width:860px){.who{grid-template-columns:1fr}}
+
+/* Inscription */
+.reg{background:linear-gradient(180deg,var(--ivory),var(--cream))}
+.reg-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border-radius:32px;overflow:hidden;box-shadow:0 50px 100px -40px rgba(22,15,28,.45);background:var(--white)}
+.reg-side{position:relative;color:#fff;padding:44px 38px;display:flex;flex-direction:column;justify-content:flex-end;min-height:560px;isolation:isolate}
+.reg-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.reg-side::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,15,28,.15),rgba(22,15,28,.92) 70%);z-index:-1}
+.reg-side .quote{font-family:var(--serif);font-size:2.2rem;line-height:1.05;font-style:italic;margin:0 0 22px}
+.ticket{border:1px dashed rgba(255,255,255,.35);border-radius:18px;padding:18px 20px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.ticket div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:.92rem}
+.ticket div:last-child{border:0}
+.ticket span{color:#cbb9d4}
+.ticket b{text-align:right}
+.form-card{padding:46px 46px 40px}
+.form-card h2{font-size:2.6rem;margin:6px 0 6px}
+.form-card .intro{color:var(--muted);margin:0 0 26px}
+.field,fieldset{margin:0 0 20px;border:0;padding:0;min-width:0}
+.lbl,legend{display:block;font-weight:700;font-size:.9rem;margin-bottom:8px;padding:0}
+.req{color:var(--rose-2)}
+.hint{color:var(--muted);font-weight:500}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;font:inherit;font-size:1rem;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fdfbf8;transition:border-color .2s,box-shadow .2s,background .2s;color:var(--ink)}
+input:focus,textarea:focus{outline:0;border-color:var(--gold);background:#fff;box-shadow:0 0 0 4px rgba(212,169,90,.18)}
 textarea{min-height:110px;resize:vertical}
-fieldset{border:0;margin:0 0 20px;padding:0}
 .choices{display:grid;gap:10px}
 .choices.three{grid-template-columns:repeat(3,1fr)}
-.choice{position:relative}
-.choice input{position:absolute;opacity:0;pointer-events:none}
-.choice > span{display:flex;align-items:center;gap:10px;border:1px solid #d8ccb7;border-radius:12px;padding:12px 14px;cursor:pointer;background:var(--ivory);transition:all .2s;min-height:52px;line-height:1.25}
-.choice > span::before{content:"";flex:0 0 18px;height:18px;border:2px solid var(--gold-light);border-radius:50%;background:#fff;transition:all .2s}
-.choice > input[type=checkbox]+span::before{border-radius:5px}
-.choice input:checked+span{border-color:var(--green);background:var(--green-soft);font-weight:700}
-.choice input:checked+span::before{background:var(--green);border-color:var(--green);box-shadow:inset 0 0 0 3px #fff}
-.choice input:focus-visible+span{box-shadow:0 0 0 3px rgba(47,122,59,.25)}
-.choice small{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
-.anon{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-size:.93rem;color:var(--muted);cursor:pointer}
-.anon input{margin-top:4px;accent-color:var(--green);width:18px;height:18px}
-.err{color:var(--error);font-size:.86rem;margin-top:6px;display:none}
-.field.invalid .err,fieldset.invalid .err{display:block}
-.field.invalid input{border-color:var(--error)}
-.submit{width:100%;margin-top:6px}
-.submit[disabled]{opacity:.7;cursor:wait}
-.privacy{font-size:.82rem;color:var(--muted);text-align:center;margin-top:14px}
-.form-msg{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:#fdecea;color:var(--error);font-size:.93rem}
-
-.thanks{display:none;text-align:center;padding:10px 0}
-.thanks .big{font-family:'Great Vibes',cursive;color:var(--green);font-size:3rem;line-height:1}
-.thanks h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;margin:6px 0 10px}
-.thanks .recap{background:var(--ivory);border:1px solid var(--line);border-radius:14px;padding:14px;margin:18px 0;text-align:left;font-size:.95rem}
-.btn-wa{display:inline-flex;align-items:center;gap:8px;background:#25a244;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;margin-top:6px}
-
-footer{text-align:center;padding:36px 18px 46px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);background:var(--cream)}
-footer .sig{font-family:'Great Vibes',cursive;font-size:1.6rem;color:var(--gold-dark)}
-
-@media (max-width:640px){
-  body{font-size:16px}
-  .days{grid-template-columns:1fr}
-  .choices.three{grid-template-columns:1fr}
-  .form-card{padding:24px 16px;border-radius:18px}
-  section{padding:44px 0}
-  .wrap{padding:0 16px}
+.choice{position:relative;cursor:pointer}
+.choice input{position:absolute;opacity:0}
+.choice>span{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fdfbf8;font-weight:600;transition:.2s;height:100%}
+.choice>span::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #cdbfa8;transition:.2s;background:#fff}
+.choice input[type=checkbox]+span::before{border-radius:6px}
+.choice input:checked+span{border-color:var(--gold);background:#fff8ec;box-shadow:0 8px 20px -12px rgba(176,138,79,.6)}
+.choice input:checked+span::before{border-color:var(--gold-2);background:var(--gold-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/13px no-repeat}
+.choice input:focus-visible+span{box-shadow:0 0 0 4px rgba(212,169,90,.25)}
+.choice small{display:block;font-weight:500;color:var(--muted);font-size:.82rem}
+.anon{display:flex;gap:10px;align-items:flex-start;font-size:.87rem;color:var(--muted);margin-top:10px;cursor:pointer}
+.anon input{margin-top:4px;accent-color:var(--gold-2)}
+.err{display:none;color:var(--error);font-size:.85rem;margin-top:6px;font-weight:600}
+.invalid .err{display:block}
+.invalid input[type=text],.invalid input[type=tel],.invalid input[type=email]{border-color:var(--error)}
+.invalid .choice>span{border-color:#e9b4ad}
+.submit{width:100%;padding:19px;font-size:1rem;margin-top:6px}
+.submit:disabled{opacity:.7;cursor:wait}
+.form-msg{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:#fbeaea;color:var(--error);font-weight:600;font-size:.92rem}
+.privacy{font-size:.8rem;color:var(--muted);text-align:center;margin:16px 0 0}
+.thanks{display:none;text-align:center;padding:20px 0;outline:0}
+.thanks .big{font-family:'Great Vibes',cursive;font-size:4rem;line-height:1}
+.thanks h3{font-family:var(--serif);font-size:2.1rem;margin:6px 0 10px}
+.thanks .recap{text-align:left;background:var(--cream);border-radius:16px;padding:18px 20px;margin:18px 0;font-size:.95rem}
+.thanks .recap .ic{color:var(--gold-2);margin-right:4px}
+.btn-wa{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;box-shadow:0 12px 26px -12px rgba(37,211,102,.7)}
+@media (max-width:960px){
+  .reg-grid{grid-template-columns:1fr}
+  .reg-side{min-height:420px;padding:32px 24px}
+  .form-card{padding:34px 22px 30px}
 }
+@media (max-width:520px){.choices.three{grid-template-columns:1fr}}
 
-.hero-photo{width:min(300px,76vw);aspect-ratio:4/5;margin:22px auto 0;border-radius:999px 999px 26px 26px;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 2px var(--gold-light),0 16px 36px rgba(138,106,53,.25)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.module .art.photo{padding:0;height:250px;background:#eee}
-.module .art.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.module.talkshow .art.photo{flex:0 0 300px;height:260px;align-self:center}
-.singlesgrid{display:grid !important;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:16px !important}
-.singlesgrid figure{margin:0}
-.singlesgrid .pics{display:grid;grid-template-columns:1fr 1fr;gap:6px;border-radius:14px;overflow:hidden}
-.singlesgrid img{width:100%;height:220px;object-fit:cover;display:block}
-.singlesgrid .sad img{filter:grayscale(.55)}
-.singlesgrid figcaption{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;margin-top:8px}
-.singlesgrid .sad figcaption{color:#7d7068}.singlesgrid .happy figcaption{color:var(--green);font-weight:700}
-.singlesgrid .arrow{color:var(--gold);width:44px}
-.form-banner{max-width:640px;margin:0 auto 18px;height:200px;border-radius:22px;overflow:hidden;position:relative}
-.form-banner img{width:100%;height:100%;object-fit:cover;display:block}
-.form-banner span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(30,22,14,.75));color:#fff;font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-style:italic;text-align:center}
-@media (max-width:640px){
-  .singlesgrid{grid-template-columns:1fr}
-  .singlesgrid .arrow{transform:rotate(90deg);margin:0 auto}
-  .singlesgrid img{height:190px}
-  .module.talkshow .art.photo{flex:auto;height:250px}
-}
-.ic{width:1.05em;height:1.05em;vertical-align:-.16em;margin-right:6px;flex:0 0 auto}
-.facts li{display:inline-flex;align-items:center}
-.facts .ic{color:var(--gold)}
-.orn{width:18px;height:18px;color:var(--gold)}
-.hero-art{width:min(300px,78vw);margin:18px auto 0}
-.hero-art svg{width:100%;height:auto;display:block}
-.tagline{display:inline-block;margin:16px auto 0;padding:10px 18px;border-radius:14px;background:var(--green);color:#fff;font-weight:700;font-size:clamp(.98rem,3.6vw,1.12rem);line-height:1.35;max-width:560px;box-shadow:0 6px 18px rgba(47,122,59,.25)}
-.dayhead{text-align:center;margin:10px 0 22px}
-.dayhead.day2{margin-top:44px}
-.dayhead .num{font-family:'Great Vibes',cursive;font-size:2.2rem;color:var(--gold);line-height:1}
-.dayhead h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;margin:4px 0}
-.dayhead .when,.place .ic{color:var(--green)}
-.dayhead .when{font-weight:700;display:inline-flex;align-items:center;gap:2px;flex-wrap:wrap;justify-content:center}
-.dayhead .when .ic{margin-left:8px}
-.modules{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.module{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#fffdf9,#fbf6ec);overflow:hidden;display:flex;flex-direction:column}
-.module .art{background:#fff;border-bottom:1px solid var(--line);padding:14px;display:flex;justify-content:center}
-.module .art svg{width:100%;max-width:220px;height:auto;display:block}
-.module .mbody{padding:20px 22px 22px}
-.mnum{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
-.module h4{font-family:'Cormorant Garamond',serif;font-size:1.5rem;line-height:1.15;margin:4px 0 10px}
-.module ul{margin:0;padding-left:18px;color:var(--muted);font-size:.97rem}
-.module li{margin:4px 0}
-.module.wide{grid-column:1/-1}
-.module.wide .art svg{max-width:420px}
-.twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.twocol h5{margin:0 0 6px;font-size:.95rem;text-transform:uppercase;letter-spacing:.08em}
-.twocol>div{border-radius:14px;padding:14px 16px}
-.bad{background:#f6efee}.bad h5{color:#a14a3c}
-.good{background:var(--green-soft)}.good h5{color:var(--green)}
-.talkshow{flex-direction:row;align-items:center}
-.talkshow .art{border-bottom:0;border-right:1px solid var(--line);flex:0 0 240px;align-self:stretch;align-items:center}
-.btn-wa .ic{margin-right:2px}
-.module.talkshow .art svg{max-width:200px}
-@media (max-width:640px){
-  .modules,.twocol{grid-template-columns:1fr}
-  .talkshow{flex-direction:column}
-  .talkshow .art{border-right:0;border-bottom:1px solid var(--line);flex:auto;width:100%}
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.faq details{border:1px solid var(--line);border-radius:18px;background:var(--white);margin-bottom:12px;transition:box-shadow .3s,border-color .3s}
+.faq details[open]{box-shadow:var(--shadow);border-color:var(--gold)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 24px;font-weight:700;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:1.3rem;font-weight:500;transition:transform .3s,background .3s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--grad)}
+.faq details p{margin:0;padding:0 24px 22px;color:var(--muted)}
+.faq-aside .btn{margin-top:20px}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr;gap:20px}}
+
+/* Lieu */
+.venue{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:32px;overflow:hidden;background:var(--night-2);border:1px solid rgba(255,255,255,.08)}
+.venue .info{padding:50px 44px}
+.venue .info h2{color:#fff}
+.venue .row{display:flex;gap:14px;align-items:flex-start;margin:18px 0;color:#e9dfee}
+.venue .row .i{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(212,169,90,.14);color:var(--gold);display:grid;place-items:center}
+.venue .row small{display:block;color:#a99bb2;font-size:.8rem}
+.venue iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.3) contrast(1.05)}
+@media (max-width:860px){.venue{grid-template-columns:1fr}.venue .info{padding:34px 24px}.venue iframe{min-height:300px}}
+
+/* Appel final */
+.final{position:relative;text-align:center;padding:100px 0;color:#fff;background:var(--night);overflow:hidden;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;background:url(images/famille-heureuse.jpg) center 30%/cover;opacity:.18;z-index:-1}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(228,138,143,.45),transparent 60%);z-index:-1}
+.final h2{font-size:clamp(2.4rem,6vw,4.4rem);max-width:820px;margin:10px auto 18px}
+.final p{color:#d9cde0;max-width:560px;margin:0 auto 30px}
+
+footer{background:#0f0a13;color:#a99bb2;padding:46px 0 34px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer .sig{font-family:'Great Vibes',cursive;font-size:2rem;color:var(--gold);line-height:1}
+
+/* Apparition au défilement */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+.to-top{position:fixed;right:18px;bottom:18px;width:50px;height:50px;border-radius:50%;border:0;background:var(--grad);color:#2a1a1f;box-shadow:var(--shadow);cursor:pointer;opacity:0;transform:translateY(20px);transition:.3s;z-index:40;display:grid;place-items:center}
+.to-top.show{opacity:1;transform:none}
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--grad);z-index:60;width:0}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
 
-<header class="hero">
-  <img class="logo" src="data:image/webp;base64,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" alt="Logo Église Évangélique du Cameroun">
-  <p class="church">Église Évangélique du Cameroun · Paroisse de Bonamoutongo</p>
-  <p class="kicker">Séminaire &amp; Talk-show</p>
-  <h1>Deux cœurs, <span class="q">un projet</span></h1>
-  <p class="subtitle">Se préparer au mariage selon le cœur de Dieu.<br>Pour les célibataires, les fiancé(e)s et les jeunes.</p>
-  <p class="tagline">Célibataire et toujours seul(e) ? Découvre ce qui bloque… et comment le corriger.</p>
-  <div class="hero-photo"><img src="images/couple-bague.jpg" alt="Un couple de fiancés montre sa bague de fiançailles" style="object-position:center 55%"></div>
-  <ul class="facts">
-    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><b>11 &amp; 12 décembre</b></li>
-    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>18h – 20h</b>&nbsp;chaque soir</li>
-    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Paroisse EEC Bonamoutongo</li>
-  </ul>
-  <a class="cta" href="#inscription">Je m’inscris</a>
-  <span class="free">Entrée libre et gratuite · Places illimitées</span>
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/logo-eec.webp" alt="Logo Église Évangélique du Cameroun"><span><b>Deux cœurs, un projet</b><small>EEC Bonamoutongo</small></span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#vision">Le projet</a></li>
+      <li><a href="#programme">Programme</a></li>
+      <li><a href="#pour-qui">Pour qui ?</a></li>
+      <li><a href="#faq">Questions</a></li>
+      <li><a href="#lieu">Lieu</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#inscription">Je m’inscris</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="grid-lines"></div>
+  <div class="hearts" id="hearts"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="church reveal">Église Évangélique du Cameroun · Paroisse de Bonamoutongo</p>
+      <p class="kicker reveal d1">Séminaire &amp; Talk-show</p>
+      <h1 class="reveal d1">Deux cœurs,<br><em class="grad-text">un projet</em></h1>
+      <p class="subtitle reveal d2">Se préparer au mariage selon le cœur de Dieu. Pour les célibataires, les fiancé(e)s et les jeunes.</p>
+      <p class="tagline reveal d2">Célibataire et toujours seul(e) ? Découvre ce qui bloque… et comment le corriger.</p>
+      <div class="actions reveal d3">
+        <a class="btn btn-primary" href="#inscription">Je m’inscris gratuitement <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#programme">Voir le programme</a>
+      </div>
+      <ul class="facts reveal d3">
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><b>Vendredi 11 décembre</b></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18h – 20h</li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Paroisse EEC Bonamoutongo</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal d2">
+      <div class="ring"></div>
+      <div class="arch"><img src="images/couple-bague.jpg" alt="Un couple de fiancés montre sa bague de fiançailles" style="object-position:center 55%"></div>
+      <div class="float-card fc1"><div class="badge">2</div><div><b>temps forts</b><small>Séminaire puis talk-show</small></div></div>
+      <div class="float-card fc2"><div class="badge"><svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><div><b>Entrée gratuite</b><small>Places illimitées</small></div></div>
+    </div>
+  </div>
 </header>
 
+<div class="ticker" aria-hidden="true"><div class="track">
+  <span>Se préparer au mariage</span><span>Bâtir sur le Roc</span><span>Cœurs ouverts</span><span>Pureté et liberté</span><span>Bien choisir son conjoint</span><span>Deux cœurs, un projet</span>
+  <span>Se préparer au mariage</span><span>Bâtir sur le Roc</span><span>Cœurs ouverts</span><span>Pureté et liberté</span><span>Bien choisir son conjoint</span><span>Deux cœurs, un projet</span>
+</div></div>
+
 <main>
-<section class="vision">
+<section class="section" style="padding-bottom:40px">
   <div class="wrap">
-    <div class="ornament"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg></div>
-    <h2>Le mariage ne commence pas le jour des noces</h2>
-    <p class="lead">Il commence bien avant : dans le cœur, dans les choix que l’on fait, dans la manière dont on se prépare.</p>
-    <p>Aujourd’hui, beaucoup de foyers se brisent, non par manque d’amour, mais parce que personne n’a osé poser les vraies questions avant de dire « oui ». On prépare la robe, la salle et la fête pendant des mois… mais qui prépare le foyer qui doit durer toute une vie ?</p>
-    <p>Tu es célibataire, fiancé(e) ou jeune, et tu rêves d’un mariage solide, heureux, qui honore Dieu ? Tu te poses peut-être déjà ces questions :</p>
-    <ul class="questions">
-      <li>Pourquoi suis-je toujours seul(e) alors que je veux me marier ?</li>
-      <li>Comment savoir si c’est la bonne personne ?</li>
-      <li>Que dit vraiment la Bible sur le mariage, la pureté et la sexualité ?</li>
-      <li>Comment me libérer de la pornographie ou de la masturbation ?</li>
-      <li>Comment gérer l’argent, les familles, les conflits à deux ?</li>
-      <li>Et si j’attends encore… que dois-je faire de ma saison de célibat ?</li>
-    </ul>
-    <p>Pendant deux soirées, nous t’invitons à t’arrêter, à écouter, et à <strong>bâtir dès maintenant</strong> les fondations de ton futur foyer. Le premier soir pour être enseigné ; le second pour entendre, sans tabou et à cœur ouvert, des couples qui ont traversé les joies et les tempêtes du mariage.</p>
-    <p><strong>Ne viens pas seul(e) : invite tes ami(e)s, ton/ta fiancé(e), les jeunes de ton entourage.</strong></p>
-    <blockquote class="verse">«&nbsp;Si l’Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain.&nbsp;»<cite>Psaume 127 : 1</cite></blockquote>
-  </div>
-</section>
-
-<section class="program">
-  <div class="wrap">
-    <div class="ornament"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg></div>
-    <h2>Le programme</h2>
-
-    <div class="dayhead"><div class="num">Jour 1</div><h3>Séminaire : Bâtir sur le Roc</h3><div class="when"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Vendredi 11 décembre · <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18h – 20h</div></div>
-    <div class="modules">
-      <article class="module wide talkshow"><div class="art photo"><img src="images/famille-heureuse.jpg" alt="Une famille heureuse" loading="lazy" style="object-position:center 30%"></div><div class="mbody"><div class="mnum">Module 1</div><h4>Le plan de Dieu pour le mariage</h4><ul><li>Pourquoi Dieu a créé le mariage (Genèse 2)</li><li>Une alliance pour la vie, pas un simple contrat</li><li>La place de l’homme et de la femme dans le foyer</li></ul></div></article>
-      <article class="module wide">
-        <div class="art singlesgrid">
-          <figure class="sad"><div class="pics"><img src="images/celibataire-triste-1.jpg" alt="Une jeune femme seule qui pleure" loading="lazy" style="object-position:center 25%"><img src="images/celibataire-triste-2.jpg" alt="Une jeune femme triste, une larme sur la joue" loading="lazy" style="object-position:center 35%"></div><figcaption>Seul(e), découragé(e), bloqué(e)…</figcaption></figure>
-          <div class="arrow"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 12 H40 M32 4 L42 12 L32 20" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <figure class="happy"><div class="pics"><img src="images/celibataire-heureuse-1.jpg" alt="Une jeune femme épanouie et souriante" loading="lazy" style="object-position:center 35%"><img src="images/celibataire-heureuse-2.jpg" alt="Une jeune femme qui saute de joie" loading="lazy" style="object-position:center 30%"></div><figcaption>…libre, épanoui(e) et prêt(e) !</figcaption></figure>
-        </div>
-        <div class="mbody">
-          <div class="mnum">Module 2</div>
-          <h4>Célibataire et toujours seul(e) ? Ce qui bloque… et comment le corriger</h4>
-          <div class="twocol">
-            <div class="bad"><h5>Ce qui ne marche pas</h5><ul>
-              <li>Une liste « parfaite » impossible : chercher une star, pas un(e) partenaire</li>
-              <li>Rester caché(e) : maison, travail, église… sans jamais s’ouvrir aux autres</li>
-              <li>L’amertume, la jalousie et la comparaison qui ferment le cœur</li>
-              <li>Le désespoir qui pousse aux compromis et aux mauvaises relations</li>
-              <li>Les blessures du passé jamais guéries</li>
-              <li>Attendre passivement que « Dieu fasse tout »</li>
-            </ul></div>
-            <div class="good"><h5>Comment corriger</h5><ul>
-              <li>Distinguer l’essentiel (foi, caractère, valeurs) du secondaire</li>
-              <li>Élargir son cercle : services, groupes, activités saines</li>
-              <li>Cultiver la joie et la reconnaissance dans sa saison actuelle</li>
-              <li>Fixer des limites claires et ne pas brader sa valeur</li>
-              <li>Pardonner, se faire accompagner et guérir</li>
-              <li>Prier <strong>et</strong> agir avec sagesse : travailler son caractère, sa présentation, ses finances</li>
-            </ul></div>
-          </div>
-        </div>
-      </article>
-      <article class="module"><div class="art photo"><img src="images/bien-choisir.jpg" alt="Un père souriant avec son bébé" loading="lazy" style="object-position:center 40%"></div><div class="mbody"><div class="mnum">Module 3</div><h4>Bien choisir son conjoint</h4><ul><li>Critères de Dieu ou critères du monde ?</li><li>Les signaux d’alarme à ne jamais ignorer</li><li>Le rôle des parents, des pasteurs et des conseillers</li></ul></div></article>
-      <article class="module"><div class="art photo"><img src="images/telephone-piege.jpg" alt="Une main qui tient un téléphone" loading="lazy" style="object-position:center 40%"></div><div class="mbody"><div class="mnum">Module 4</div><h4>Masturbation et pornographie : briser les chaînes</h4><ul><li>En parler enfin, sans tabou et sans condamnation</li><li>Ce que cela fait au cerveau, au cœur et au futur couple</li><li>Pourquoi ce n’est pas « privé » : un piège qui suit jusque dans le mariage</li><li>Des étapes concrètes pour s’en libérer : redevabilité, protection du téléphone, renouvellement de l’intelligence</li><li>La grâce de Dieu pour recommencer</li></ul></div></article>
-      <article class="module"><div class="art photo"><img src="images/couple-purete.jpg" alt="Un couple de fiancés souriants" loading="lazy" style="object-position:center 20%"></div><div class="mbody"><div class="mnum">Module 5</div><h4>Fréquentation, fiançailles et pureté</h4><ul><li>Fréquenter sans se perdre : des limites saines</li><li>Les fiançailles : un temps de préparation, pas une formalité</li><li>Dot, cérémonie et attentes des familles</li></ul></div></article>
-      <article class="module"><div class="art photo"><img src="images/communication.jpg" alt="Un couple assis face à face qui se parle sérieusement" loading="lazy" style="object-position:center 35%"></div><div class="mbody"><div class="mnum">Module 6</div><h4>Communication, finances et belle-famille</h4><ul><li>Apprendre à se parler et à gérer les conflits</li><li>Argent : transparence, budget et projets communs</li><li>Trouver sa place face aux deux familles</li></ul></div></article>
+    <div class="stats">
+      <div class="stat reveal"><div class="n grad-text" data-count="1">1</div><p>soirée exceptionnelle</p></div>
+      <div class="stat reveal d1"><div class="n grad-text" data-count="6">6</div><p>modules d’enseignement</p></div>
+      <div class="stat reveal d2"><div class="n grad-text" data-count="100" data-suffix=" %">100 %</div><p>gratuit</p></div>
+      <div class="stat reveal d3"><div class="n grad-text">∞</div><p>places : invite tes ami(e)s</p></div>
     </div>
-
-    <div class="dayhead day2"><div class="num">Jour 2</div><h3>Talk-show : Cœurs ouverts</h3><div class="when"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Samedi 12 décembre · <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18h – 20h</div></div>
-    <article class="module wide talkshow">
-      <div class="art"><svg viewBox="0 0 200 150" role="img" aria-label="Un micro et des cœurs" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="78" r="66" fill="#f4ecdf"/><rect x="86" y="24" width="28" height="52" rx="14" fill="#2b2622"/><g stroke="#6f655b" stroke-width="1.5"><path d="M88 38 h24 M88 46 h24 M88 54 h24"/></g><path d="M76 66 Q76 92 100 92 Q124 92 124 66" stroke="#b08a4f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M100 92 V118 M84 120 H116" stroke="#b08a4f" stroke-width="5" stroke-linecap="round"/><path transform="translate(48 46) scale(0.8)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#2f7a3b"/><path transform="translate(154 40) scale(0.7)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#b08a4f"/><path transform="translate(160 96) scale(0.55)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#2f7a3b"/></svg></div>
-      <div class="mbody"><ul>
-        <li>Des couples mariés expérimentés sur le plateau</li>
-        <li>Leurs joies, leurs crises, leurs secrets</li>
-        <li>Réponses franches à <strong>vos</strong> questions, sur tous les sujets du séminaire</li>
-        <li>Questions anonymes acceptées : pose la tienne dès ton inscription !</li>
-      </ul></div>
-    </article>
-
-    <p class="place"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><strong>Paroisse EEC de Bonamoutongo</strong>, derrière China Mall<br>
-    <a href="https://www.google.com/maps/search/?api=1&amp;query=EEC+Bonamoutongo+China+Mall" target="_blank" rel="noopener">Voir l’itinéraire sur Google Maps</a></p>
-  </div>
-</section>
-
-<section id="inscription">
-  <div class="wrap">
-    <div class="ornament"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg></div>
-    <h2>Inscription</h2>
-    <p class="intro">C’est gratuit et cela prend une minute. Ton inscription nous aide à bien t’accueillir.</p>
-
-    <div class="form-banner"><img src="images/bague-fiancailles.jpg" alt="Une bague de fiançailles au doigt d’une femme" loading="lazy" style="object-position:center 48%"><span>Ton « oui » se prépare aujourd’hui.</span></div>
-    <div class="form-card">
-      <form id="regForm" novalidate>
-        <div class="field" id="f-nom">
-          <label class="lbl" for="nom">Nom et prénom <span class="req">*</span></label>
-          <input type="text" id="nom" name="nom" autocomplete="name" required>
-          <div class="err">Merci d’indiquer ton nom.</div>
-        </div>
-
-        <div class="field" id="f-tel">
-          <label class="lbl" for="telephone">Téléphone / WhatsApp <span class="req">*</span></label>
-          <input type="tel" id="telephone" name="telephone" autocomplete="tel" inputmode="tel" placeholder="6XX XX XX XX" required>
-          <div class="err">Merci d’indiquer un numéro valide.</div>
-        </div>
-
-        <div class="field" id="f-email">
-          <label class="lbl" for="email">E-mail <span class="hint">(facultatif)</span></label>
-          <input type="email" id="email" name="email" autocomplete="email" placeholder="exemple@gmail.com">
-          <div class="err">Cette adresse e-mail ne semble pas valide.</div>
-        </div>
-
-        <fieldset id="f-statut">
-          <legend>Je suis <span class="req">*</span></legend>
-          <div class="choices three">
-            <label class="choice"><input type="radio" name="statut" value="Célibataire"><span>Célibataire</span></label>
-            <label class="choice"><input type="radio" name="statut" value="Fiancé(e)"><span>Fiancé(e)</span></label>
-            <label class="choice"><input type="radio" name="statut" value="Jeune"><span>Jeune</span></label>
-          </div>
-          <div class="err">Merci de choisir une option.</div>
-        </fieldset>
-
-        <fieldset id="f-jours">
-          <legend>Je participerai au <span class="req">*</span></legend>
-          <div class="choices">
-            <label class="choice"><input type="checkbox" name="jours" value="Jour 1" checked><span><span>Jour 1 : Séminaire<small>Vendredi 11 décembre, 18h – 20h</small></span></span></label>
-            <label class="choice"><input type="checkbox" name="jours" value="Jour 2" checked><span><span>Jour 2 : Talk-show avec les couples<small>Samedi 12 décembre, 18h – 20h</small></span></span></label>
-          </div>
-          <div class="err">Choisis au moins une soirée.</div>
-        </fieldset>
-
-        <div class="field">
-          <label class="lbl" for="question">Ma question aux couples mariés <span class="hint">(facultatif)</span></label>
-          <textarea id="question" name="question" maxlength="1000" placeholder="Ex. : Comment avez-vous surmonté votre plus grande crise de couple ?"></textarea>
-          <label class="anon"><input type="checkbox" id="anonyme" name="anonyme" checked> Poser ma question de façon anonyme (mon nom ne sera pas communiqué aux couples).</label>
-        </div>
-
-        <!-- anti-robot field, keep empty -->
-        <input type="text" name="site_web" id="site_web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-
-        <button class="cta submit" type="submit" id="submitBtn">Valider mon inscription</button>
-        <div class="form-msg" id="formMsg"></div>
-        <p class="privacy">Tes informations servent uniquement à l’organisation de cet événement par la Paroisse EEC de Bonamoutongo.</p>
-      </form>
-
-      <div class="thanks" id="thanks" tabindex="-1">
-        <div class="big">Merci !</div>
-        <h3>Ton inscription est confirmée</h3>
-        <p>Nous avons hâte de te voir. Note bien les dates dans ton agenda.</p>
-        <div class="recap" id="recap"></div>
-        <p>Aide-nous à toucher d’autres célibataires et jeunes :</p>
-        <a class="btn-wa" id="shareWa" target="_blank" rel="noopener" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Partager sur WhatsApp</a>
+    <div class="countdown-box reveal">
+      <div><span class="eyebrow">Le compte à rebours</span><h3>Vendredi 11 décembre, 18h</h3><p>Il ne reste plus beaucoup de temps pour réserver ta place.</p></div>
+      <div class="cd" id="countdown">
+        <div><b id="cd-d">00</b><small>Jours</small></div>
+        <div><b id="cd-h">00</b><small>Heures</small></div>
+        <div><b id="cd-m">00</b><small>Min</small></div>
+        <div><b id="cd-s">00</b><small>Sec</small></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section" id="vision" style="padding-top:70px">
+  <div class="wrap vision-grid">
+    <div class="collage reveal">
+      <img class="c1" src="images/famille-heureuse.jpg" alt="Une famille heureuse" loading="lazy" style="object-position:center 30%">
+      <img class="c2" src="images/couple-purete.jpg" alt="Un couple de fiancés souriants" loading="lazy" style="object-position:center 20%">
+      <div class="stamp"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="10.5" letter-spacing="3" fill="#d4a95a" font-family="Plus Jakarta Sans,sans-serif" font-weight="700"><textPath href="#circ">SI L’ÉTERNEL NE BÂTIT LA MAISON · PS 127 ·</textPath></text></svg>11 &amp; 12<br>déc.</div>
+    </div>
+    <div>
+      <span class="eyebrow reveal">Notre vision</span>
+      <h2 class="reveal">Le mariage ne commence pas le jour des noces</h2>
+      <p class="lead reveal">Il commence bien avant : dans le cœur, dans les choix que l’on fait, dans la manière dont on se prépare.</p>
+      <p class="reveal">Aujourd’hui, beaucoup de foyers se brisent, non par manque d’amour, mais parce que personne n’a osé poser les vraies questions avant de dire « oui ». On prépare la robe, la salle et la fête pendant des mois… mais qui prépare le foyer qui doit durer toute une vie ?</p>
+      <p class="reveal">Tu es célibataire, fiancé(e) ou jeune, et tu rêves d’un mariage solide, heureux, qui honore Dieu ? Tu te poses peut-être déjà ces questions :</p>
+      <ul class="qgrid">
+        <li class="reveal">Pourquoi suis-je toujours seul(e) alors que je veux me marier ?</li>
+        <li class="reveal d1">Comment savoir si c’est la bonne personne ?</li>
+        <li class="reveal">Que dit vraiment la Bible sur le mariage, la pureté et la sexualité ?</li>
+        <li class="reveal d1">Comment me libérer de la pornographie ou de la masturbation ?</li>
+        <li class="reveal">Comment gérer l’argent, les familles, les conflits à deux ?</li>
+        <li class="reveal d1">Et si j’attends encore… que dois-je faire de ma saison de célibat ?</li>
+      </ul>
+      <p class="reveal">Le temps d’une soirée, nous t’invitons à t’arrêter, à écouter, et à <strong>bâtir dès maintenant</strong> les fondations de ton futur foyer. D’abord pour être enseigné(e) ; ensuite pour entendre, sans tabou et à cœur ouvert, des couples qui ont traversé les joies et les tempêtes du mariage.</p>
+      <p class="reveal"><strong>Ne viens pas seul(e) : invite tes ami(e)s, ton/ta fiancé(e), les jeunes de ton entourage.</strong></p>
+      <blockquote class="verse reveal">« Si l’Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. »<cite>Psaume 127 : 1</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="programme">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow reveal">Le programme</span>
+      <h2 class="reveal">Une soirée pour <span class="grad-text">bâtir ton foyer</span></h2>
+      <div class="tabs reveal" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="j1">Partie 1 · Séminaire<small>Bâtir sur le Roc</small></button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="j2">Partie 2 · Talk-show<small>Cœurs ouverts</small></button>
+      </div>
+    </div>
+
+    <div class="panel active" id="j1" role="tabpanel">
+      <div class="dayline"><h3>Séminaire : Bâtir sur le Roc</h3><div class="when"><span>Vendredi 11 décembre</span><span>18h – 20h</span></div></div>
+      <div class="modules">
+        <article class="module wide reveal"><div class="ph"><span class="num">Module 1</span><img src="images/famille-heureuse.jpg" alt="Une famille heureuse" loading="lazy" style="object-position:center 30%"></div><div class="body"><h4>Le plan de Dieu pour le mariage</h4><ul><li>Pourquoi Dieu a créé le mariage (Genèse 2)</li><li>Une alliance pour la vie, pas un simple contrat</li><li>La place de l’homme et de la femme dans le foyer</li></ul></div></article>
+
+        <article class="module wide reveal">
+          <div class="ph beforeafter">
+            <figure class="sad"><img src="images/celibataire-triste-1.jpg" alt="Une jeune femme seule qui pleure" loading="lazy" style="object-position:center 25%"><figcaption>Seul(e), découragé(e), bloqué(e)…</figcaption></figure>
+            <figure class="happy"><img src="images/celibataire-heureuse-1.jpg" alt="Une jeune femme épanouie et souriante" loading="lazy" style="object-position:center 35%"><figcaption>…libre, épanoui(e) et prêt(e) !</figcaption></figure>
+          </div>
+          <div class="body">
+            <span class="num" style="position:static;display:inline-block;margin-bottom:12px">Module 2</span>
+            <h4>Célibataire et toujours seul(e) ? Ce qui bloque… et comment le corriger</h4>
+            <div class="twocol">
+              <div class="bad"><h5>Ce qui ne marche pas</h5><ul>
+                <li>Une liste « parfaite » impossible : chercher une star, pas un(e) partenaire</li>
+                <li>Rester caché(e) : maison, travail, église… sans jamais s’ouvrir aux autres</li>
+                <li>L’amertume, la jalousie et la comparaison qui ferment le cœur</li>
+                <li>Le désespoir qui pousse aux compromis et aux mauvaises relations</li>
+                <li>Les blessures du passé jamais guéries</li>
+                <li>Attendre passivement que « Dieu fasse tout »</li>
+              </ul></div>
+              <div class="good"><h5>Comment corriger</h5><ul>
+                <li>Distinguer l’essentiel (foi, caractère, valeurs) du secondaire</li>
+                <li>Élargir son cercle : services, groupes, activités saines</li>
+                <li>Cultiver la joie et la reconnaissance dans sa saison actuelle</li>
+                <li>Fixer des limites claires et ne pas brader sa valeur</li>
+                <li>Pardonner, se faire accompagner et guérir</li>
+                <li>Prier <strong>et</strong> agir avec sagesse : travailler son caractère, sa présentation, ses finances</li>
+              </ul></div>
+            </div>
+          </div>
+        </article>
+        <article class="module reveal"><div class="ph"><span class="num">Module 3</span><img src="images/bien-choisir.jpg" alt="Un père souriant avec son bébé" loading="lazy" style="object-position:center 40%"></div><div class="body"><h4>Bien choisir son conjoint</h4><ul><li>Critères de Dieu ou critères du monde ?</li><li>Les signaux d’alarme à ne jamais ignorer</li><li>Le rôle des parents, des pasteurs et des conseillers</li></ul></div></article>
+        <article class="module reveal d1"><div class="ph"><span class="num">Module 4</span><img src="images/telephone-piege.jpg" alt="Une main qui tient un téléphone" loading="lazy" style="object-position:center 40%"></div><div class="body"><h4>Masturbation et pornographie : briser les chaînes</h4><ul><li>En parler enfin, sans tabou et sans condamnation</li><li>Ce que cela fait au cerveau, au cœur et au futur couple</li><li>Pourquoi ce n’est pas « privé » : un piège qui suit jusque dans le mariage</li><li>Des étapes concrètes pour s’en libérer : redevabilité, protection du téléphone, renouvellement de l’intelligence</li><li>La grâce de Dieu pour recommencer</li></ul></div></article>
+
+        <article class="module reveal d2"><div class="ph"><span class="num">Module 5</span><img src="images/couple-purete.jpg" alt="Un couple de fiancés souriants" loading="lazy" style="object-position:center 20%"></div><div class="body"><h4>Fréquentation, fiançailles et pureté</h4><ul><li>Fréquenter sans se perdre : des limites saines</li><li>Les fiançailles : un temps de préparation, pas une formalité</li><li>Dot, cérémonie et attentes des familles</li></ul></div></article>
+        <article class="module reveal"><div class="ph"><span class="num">Module 6</span><img src="images/communication.jpg" alt="Un couple assis face à face qui se parle sérieusement" loading="lazy" style="object-position:center 35%"></div><div class="body"><h4>Communication, finances et belle-famille</h4><ul><li>Apprendre à se parler et à gérer les conflits</li><li>Argent : transparence, budget et projets communs</li><li>Trouver sa place face aux deux familles</li></ul></div></article>
+        <article class="module span2 reveal d1"><div class="ph"><span class="num">Partie 2</span><img src="images/bague-fiancailles.jpg" alt="Une bague de fiançailles au doigt d’une femme" loading="lazy" style="object-position:center 48%"></div><div class="body"><h4>Puis place au talk-show</h4><ul><li>Dans la même soirée, des couples mariés répondent à <strong>tes</strong> questions</li><li>Pose ta question dès ton inscription, même anonymement</li></ul></div></article>
+      </div>
+    </div>
+
+    <div class="panel" id="j2" role="tabpanel">
+      <div class="dayline"><h3>Talk-show : Cœurs ouverts</h3><div class="when"><span>Vendredi 11 décembre</span><span>Juste après le séminaire</span></div></div>
+      <div class="talk">
+        <div class="mic"><div class="wave"></div><div class="wave"></div><div class="wave"></div>
+          <svg viewBox="0 0 200 150" role="img" aria-label="Un micro et des cœurs" xmlns="http://www.w3.org/2000/svg"><rect x="86" y="24" width="28" height="52" rx="14" fill="#f4ecdf"/><g stroke="#8a6a35" stroke-width="1.5"><path d="M88 38 h24 M88 46 h24 M88 54 h24"/></g><path d="M76 66 Q76 92 100 92 Q124 92 124 66" stroke="#d4a95a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M100 92 V118 M84 120 H116" stroke="#d4a95a" stroke-width="5" stroke-linecap="round"/><path transform="translate(48 46) scale(0.8)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#e48a8f"/><path transform="translate(154 40) scale(0.7)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#d4a95a"/><path transform="translate(160 96) scale(0.55)" d="M0 -6 C0 -14 -12 -17 -15 -8 C-18 1 0 12 0 12 C0 12 18 1 15 -8 C12 -17 0 -14 0 -6Z" fill="#e48a8f"/></svg>
+        </div>
+        <div class="points">
+          <div class="pt reveal"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.3c3 .2 5.5 2.5 5.5 5.7"/></svg></div><p>Des couples mariés expérimentés sur le plateau</p></div>
+          <div class="pt reveal d1"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><p>Leurs joies, leurs crises, leurs secrets</p></div>
+          <div class="pt reveal d2"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><p>Réponses franches à <strong>vos</strong> questions, sur tous les sujets du séminaire</p></div>
+          <div class="pt reveal d3"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><p>Questions anonymes acceptées : pose la tienne dès ton inscription !</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gallery" aria-hidden="true"><div class="row">
+  <img src="images/couple-bague.jpg" alt="" loading="lazy"><img src="images/celibataire-heureuse-2.jpg" alt="" loading="lazy"><img src="images/famille-heureuse.jpg" alt="" loading="lazy"><img src="images/communication.jpg" alt="" loading="lazy"><img src="images/couple-purete.jpg" alt="" loading="lazy"><img src="images/bague-fiancailles.jpg" alt="" loading="lazy"><img src="images/bien-choisir.jpg" alt="" loading="lazy"><img src="images/celibataire-heureuse-1.jpg" alt="" loading="lazy">
+  <img src="images/couple-bague.jpg" alt="" loading="lazy"><img src="images/celibataire-heureuse-2.jpg" alt="" loading="lazy"><img src="images/famille-heureuse.jpg" alt="" loading="lazy"><img src="images/communication.jpg" alt="" loading="lazy"><img src="images/couple-purete.jpg" alt="" loading="lazy"><img src="images/bague-fiancailles.jpg" alt="" loading="lazy"><img src="images/bien-choisir.jpg" alt="" loading="lazy"><img src="images/celibataire-heureuse-1.jpg" alt="" loading="lazy">
+</div></div>
+
+<section class="section" id="pour-qui">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Pour qui ?</span>
+    <h2 class="reveal">Une place t’attend, <span class="grad-text">quelle que soit ta saison</span></h2>
+    <div class="who" style="text-align:left">
+      <div class="card reveal"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg></div><h3>Célibataires</h3><p>Tu veux te marier mais tu es toujours seul(e) ? Comprends ce qui bloque, guéris, et prépare-toi avec sagesse.</p><div class="free">✓ Entrée gratuite</div></div>
+      <div class="card reveal d1"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M12 4l1.5 2h-3z"/></svg></div><h3>Fiancé(e)s</h3><p>Fiançailles, dot, familles, finances, pureté : posez les bonnes questions <em>avant</em> de dire « oui ».</p><div class="free">✓ Venez à deux</div></div>
+      <div class="card reveal d2"><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div><h3>Jeunes</h3><p>Bâtis dès maintenant les fondations de ton futur foyer : choix, pureté, liberté, et un cœur selon Dieu.</p><div class="free">✓ Invite tes ami(e)s</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reg" id="inscription">
+  <div class="wrap">
+    <div class="reg-grid reveal">
+      <aside class="reg-side">
+        <img src="images/bague-fiancailles.jpg" alt="Une bague de fiançailles au doigt d’une femme" loading="lazy" style="object-position:center 48%">
+        <p class="quote">Ton « oui » se prépare aujourd’hui.</p>
+        <div class="ticket">
+          <div><span>Date</span><b>Vendredi 11 décembre</b></div>
+          <div><span>Heure</span><b>18h – 20h</b></div>
+          <div><span>Programme</span><b>Séminaire + Talk-show</b></div>
+          <div><span>Lieu</span><b>Paroisse EEC Bonamoutongo</b></div>
+          <div><span>Entrée</span><b class="grad-text">Gratuite</b></div>
+        </div>
+      </aside>
+      <div class="form-card">
+        <span class="eyebrow">Inscription</span>
+        <h2>Réserve ta place</h2>
+        <p class="intro">C’est gratuit et cela prend une minute. Ton inscription nous aide à bien t’accueillir.</p>
+        <form id="regForm" novalidate>
+          <div class="field" id="f-nom">
+            <label class="lbl" for="nom">Nom et prénom <span class="req">*</span></label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+            <div class="err">Merci d’indiquer ton nom.</div>
+          </div>
+          <div class="field" id="f-tel">
+            <label class="lbl" for="telephone">Téléphone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel" inputmode="tel" placeholder="6XX XX XX XX" required>
+            <div class="err">Merci d’indiquer un numéro valide.</div>
+          </div>
+          <div class="field" id="f-email">
+            <label class="lbl" for="email">E-mail <span class="hint">(facultatif)</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="exemple@gmail.com">
+            <div class="err">Cette adresse e-mail ne semble pas valide.</div>
+          </div>
+          <fieldset id="f-statut">
+            <legend>Je suis <span class="req">*</span></legend>
+            <div class="choices three">
+              <label class="choice"><input type="radio" name="statut" value="Célibataire"><span>Célibataire</span></label>
+              <label class="choice"><input type="radio" name="statut" value="Fiancé(e)"><span>Fiancé(e)</span></label>
+              <label class="choice"><input type="radio" name="statut" value="Jeune"><span>Jeune</span></label>
+            </div>
+            <div class="err">Merci de choisir une option.</div>
+          </fieldset>
+          <div class="field">
+            <label class="lbl" for="question">Ma question aux couples mariés <span class="hint">(facultatif)</span></label>
+            <textarea id="question" name="question" maxlength="1000" placeholder="Ex. : Comment avez-vous surmonté votre plus grande crise de couple ?"></textarea>
+            <label class="anon"><input type="checkbox" id="anonyme" name="anonyme" checked> Poser ma question de façon anonyme (mon nom ne sera pas communiqué aux couples).</label>
+          </div>
+          <!-- champ anti-robot, à laisser vide -->
+          <input type="text" name="site_web" id="site_web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <button class="btn btn-primary submit" type="submit" id="submitBtn">Valider mon inscription</button>
+          <div class="form-msg" id="formMsg"></div>
+          <p class="privacy">Tes informations servent uniquement à l’organisation de cet événement par la Paroisse EEC de Bonamoutongo.</p>
+        </form>
+        <div class="thanks" id="thanks" tabindex="-1">
+          <div class="big grad-text">Merci !</div>
+          <h3>Ton inscription est confirmée</h3>
+          <p>Nous avons hâte de te voir. Note bien les dates dans ton agenda.</p>
+          <div class="recap" id="recap"></div>
+          <p>Aide-nous à toucher d’autres célibataires et jeunes :</p>
+          <a class="btn-wa" id="shareWa" target="_blank" rel="noopener" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Partager sur WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq-aside">
+      <span class="eyebrow reveal">Questions fréquentes</span>
+      <h2 class="reveal">Tout ce que tu veux savoir</h2>
+      <p class="reveal" style="color:var(--muted)">Une autre question ? Pose-la dans le formulaire d’inscription : les couples y répondront lors du talk-show.</p>
+      <a class="btn btn-primary reveal" href="#inscription">Je m’inscris</a>
+    </div>
+    <div class="faq">
+      <details class="reveal" open><summary>Est-ce vraiment gratuit ?</summary><p>Oui. L’entrée est libre et gratuite pour toute la soirée, et les places sont illimitées. L’inscription nous aide simplement à bien t’accueillir.</p></details>
+      <details class="reveal"><summary>Qui peut participer ?</summary><p>Les célibataires, les fiancé(e)s et les jeunes qui veulent se préparer au mariage selon le cœur de Dieu. Invite tes ami(e)s, ton/ta fiancé(e) et les jeunes de ton entourage.</p></details>
+      <details class="reveal"><summary>Comment se déroule la soirée ?</summary><p>D’abord le séminaire « Bâtir sur le Roc » et ses six modules d’enseignement, puis le talk-show « Cœurs ouverts » où des couples mariés répondent à vos questions, sans tabou.</p></details>
+      <details class="reveal"><summary>Comment poser ma question aux couples ?</summary><p>Écris-la dans le formulaire d’inscription. Par défaut elle est anonyme : ton nom ne sera pas communiqué aux couples.</p></details>
+      <details class="reveal"><summary>À quelle heure et où ?</summary><p>Le vendredi 11 décembre, de 18h à 20h, à la Paroisse EEC de Bonamoutongo, derrière China Mall.</p></details>
+      <details class="reveal"><summary>Les sujets sensibles seront-ils abordés ?</summary><p>Oui, sans tabou et sans condamnation : pureté, sexualité, pornographie, argent, familles, conflits. Le but est d’être libéré(e) et bien préparé(e).</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="lieu" style="padding-top:0;background:linear-gradient(180deg,var(--ivory) 0 90px,var(--night) 90px)">
+  <div class="wrap">
+    <div class="venue reveal">
+      <div class="info">
+        <span class="eyebrow">Le lieu</span>
+        <h2>Nous t’attendons</h2>
+        <div class="row"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><b>Paroisse EEC de Bonamoutongo</b><small>Derrière China Mall</small></div></div>
+        <div class="row"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></div><div><b>Vendredi 11 décembre</b><small>Séminaire puis talk-show</small></div></div>
+        <div class="row"><div class="i"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>18h – 20h</b><small>Entrée libre et gratuite</small></div></div>
+        <a class="btn btn-primary" style="margin-top:14px" href="https://www.google.com/maps/search/?api=1&amp;query=EEC+Bonamoutongo+China+Mall" target="_blank" rel="noopener">Voir l’itinéraire</a>
+      </div>
+      <iframe title="Carte : Paroisse EEC Bonamoutongo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=EEC+Bonamoutongo+China+Mall+Douala&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow">Ne viens pas seul(e)</span>
+    <h2 class="reveal">Ton futur foyer mérite <span class="grad-text">une soirée</span> de ton temps</h2>
+    <p class="reveal">Inscris-toi maintenant, puis partage l’invitation à tes ami(e)s, ton/ta fiancé(e) et les jeunes de ton entourage.</p>
+    <a class="btn btn-primary reveal" href="#inscription">Je réserve ma place</a>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="sig">Deux cœurs, un projet</div>
-  Église Évangélique du Cameroun · Paroisse de Bonamoutongo<br>
-  11 &amp; 12 décembre · 18h – 20h · Entrée gratuite
+  <div class="wrap">
+    <div><div class="sig">Deux cœurs, un projet</div>Église Évangélique du Cameroun · Paroisse de Bonamoutongo</div>
+    <div>Vendredi 11 décembre · 18h – 20h · Entrée gratuite</div>
+  </div>
 </footer>
+
+<button class="to-top" id="toTop" aria-label="Revenir en haut"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
 <script src="config.js"></script>
 <script>
@@ -370,8 +676,76 @@ footer .sig{font-family:'Great Vibes',cursive;font-size:1.6rem;color:var(--gold-
    (variable d’environnement SCRIPT_URL dans Coolify). Tant qu’elle est vide,
    le formulaire fonctionne en mode démonstration : rien n’est enregistré.
    ===================================================================== */
-const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || ""; // défini dans config.js
+const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || "";
+const EVENT_START = new Date('2026-12-11T18:00:00+01:00'); // heure de Douala
 
+/* ---------- Animations et navigation ---------- */
+(function(){
+  const nav = document.getElementById('nav'), bar = document.getElementById('progress'), top = document.getElementById('toTop');
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    nav.classList.toggle('scrolled', y > 40);
+    top.classList.toggle('show', y > 700);
+    bar.style.width = (h > 0 ? y / h * 100 : 0) + '%';
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  top.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));
+
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); } });
+
+  // Apparition au défilement + compteurs
+  const count = el => {
+    const end = +el.dataset.count, suf = el.dataset.suffix || '', t0 = performance.now();
+    const step = t => { const p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('[data-count]').forEach(count);
+    io.unobserve(e.target);
+  }), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Onglets du programme
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => { x.classList.toggle('active', x === t); x.setAttribute('aria-selected', x === t); });
+    document.querySelectorAll('.panel').forEach(p => {
+      p.classList.toggle('active', p.id === t.dataset.tab);
+      if (p.id === t.dataset.tab) p.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    });
+  }));
+
+  // Cœurs qui montent dans l’en-tête
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const box = document.getElementById('hearts');
+    for (let i = 0; i < 14; i++) {
+      const s = document.createElement('span');
+      s.textContent = '❤';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.fontSize = (10 + Math.random() * 18) + 'px';
+      s.style.animationDuration = (12 + Math.random() * 14) + 's';
+      s.style.animationDelay = (-Math.random() * 20) + 's';
+      box.appendChild(s);
+    }
+  }
+
+  // Compte à rebours
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    let s = Math.max(0, Math.floor((EVENT_START - Date.now()) / 1000));
+    if (s === 0) { document.querySelector('.countdown-box h3').textContent = 'C’est maintenant ! Rendez-vous à la paroisse.'; }
+    document.getElementById('cd-d').textContent = pad(Math.floor(s / 86400)); s %= 86400;
+    document.getElementById('cd-h').textContent = pad(Math.floor(s / 3600)); s %= 3600;
+    document.getElementById('cd-m').textContent = pad(Math.floor(s / 60));
+    document.getElementById('cd-s').textContent = pad(s % 60);
+  };
+  tick(); setInterval(tick, 1000);
+})();
+
+/* ---------- Formulaire d’inscription ---------- */
 (function(){
   const form = document.getElementById('regForm');
   const btn = document.getElementById('submitBtn');
@@ -389,7 +763,6 @@ const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || ""; 
     const em = $('email').value.trim();
     ok = setInvalid($('f-email'), em !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) && ok;
     ok = setInvalid($('f-statut'), !form.querySelector('input[name=statut]:checked')) && ok;
-    ok = setInvalid($('f-jours'), !form.querySelector('input[name=jours]:checked')) && ok;
     return ok;
   }
 
@@ -408,14 +781,11 @@ const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || ""; 
     }
     if ($('site_web').value) return; // robot
 
-    const jours = [...form.querySelectorAll('input[name=jours]:checked')].map(i => i.value);
     const data = {
       nom: $('nom').value.trim(),
       telephone: $('telephone').value.trim(),
       email: $('email').value.trim(),
       statut: form.querySelector('input[name=statut]:checked').value,
-      jour1: jours.includes('Jour 1') ? 'Oui' : 'Non',
-      jour2: jours.includes('Jour 2') ? 'Oui' : 'Non',
       question: $('question').value.trim(),
       anonyme: $('anonyme').checked ? 'Oui' : 'Non'
     };
@@ -433,7 +803,7 @@ const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || ""; 
         await new Promise(r => setTimeout(r, 600)); // mode démonstration
         console.warn('Mode démonstration : SCRIPT_URL non configurée, rien n’a été enregistré.');
       }
-      showThanks(data, jours);
+      showThanks(data);
     } catch (err) {
       msg.textContent = 'Oups, l’envoi a échoué. Vérifie ta connexion Internet puis réessaie.';
       msg.style.display = 'block';
@@ -443,12 +813,10 @@ const SCRIPT_URL = (window.SITE_CONFIG && window.SITE_CONFIG.SCRIPT_URL) || ""; 
 
   function esc(s){ return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
-  function showThanks(d, jours){
-    const lines = [];
-    if (jours.includes('Jour 1')) lines.push('<li><strong>Vendredi 11 décembre</strong>, 18h – 20h : Séminaire</li>');
-    if (jours.includes('Jour 2')) lines.push('<li><strong>Samedi 12 décembre</strong>, 18h – 20h : Talk-show</li>');
+  function showThanks(d){
+    const lines = ['<li><strong>Vendredi 11 décembre</strong>, 18h – 20h : Séminaire puis Talk-show</li>'];
     $('recap').innerHTML = '<strong>' + esc(d.nom) + '</strong> (' + esc(d.statut) + ')<ul style="margin:8px 0 6px;padding-left:18px">' + lines.join('') + '</ul><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Paroisse EEC Bonamoutongo, derrière China Mall';
-    const share = 'Je participe à « Deux cœurs, un projet », séminaire et talk-show pour célibataires et jeunes en préparation au mariage, les 11 et 12 décembre (18h-20h) à la Paroisse EEC Bonamoutongo. C’est gratuit ! Inscris-toi ici : ' + location.href.split('#')[0];
+    const share = 'Je participe à « Deux cœurs, un projet », séminaire et talk-show pour célibataires et jeunes en préparation au mariage, le vendredi 11 décembre (18h-20h) à la Paroisse EEC Bonamoutongo. C’est gratuit ! Inscris-toi ici : ' + location.href.split('#')[0];
     $('shareWa').href = 'https://wa.me/?text=' + encodeURIComponent(share);
     form.style.display = 'none';
     const t = $('thanks'); t.style.display = 'block'; t.focus();

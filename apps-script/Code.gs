@@ -1,6 +1,6 @@
 /**
  * « Deux cœurs, un projet » : réception des inscriptions dans Google Sheets
- * Paroisse EEC Bonamoutongo, 11 & 12 décembre
+ * Paroisse EEC Bonamoutongo, vendredi 11 décembre (séminaire puis talk-show)
  *
  * Installation : voir GUIDE-INSTALLATION.md
  *  1. Exécuter une fois la fonction  installer  (crée les onglets).
@@ -16,14 +16,12 @@ var ONGLETS = {
   CELIB:      'Célibataires',
   FIANCES:    'Fiancé(e)s',
   JEUNES:     'Jeunes',
-  JOUR1:      'Jour 1 - Séminaire',
-  JOUR2:      'Jour 2 - Talk-show',
   QUESTIONS:  'Questions aux couples',
   BILAN:      'Tableau de bord'
 };
 
 var ENTETES = ['Date d’inscription', 'Nom et prénom', 'Téléphone', 'E-mail', 'Statut',
-               'Jour 1 (Séminaire)', 'Jour 2 (Talk-show)', 'Question aux couples', 'Question anonyme'];
+               'Question aux couples', 'Question anonyme'];
 var ENTETES_QUESTIONS = ['Date', 'Question', 'Posée par', 'Statut', 'Traitée ?'];
 
 var STATUT_VERS_ONGLET = {
@@ -51,19 +49,15 @@ function doPost(e) {
     if (!nom || !tel) return repondre({ ok: false, erreur: 'champs manquants' });
 
     var statut = STATUT_VERS_ONGLET[p.statut] ? p.statut : 'Jeune';
-    var jour1 = p.jour1 === 'Oui' ? 'Oui' : 'Non';
-    var jour2 = p.jour2 === 'Oui' ? 'Oui' : 'Non';
     var question = nettoyer(p.question, 1000);
     var anonyme = p.anonyme === 'Non' ? 'Non' : 'Oui';
     var maintenant = new Date();
 
-    var ligne = [maintenant, nom, tel, nettoyer(p.email, 120), statut, jour1, jour2, question, anonyme];
+    var ligne = [maintenant, nom, tel, nettoyer(p.email, 120), statut, question, anonyme];
 
     var ss = SpreadsheetApp.getActiveSpreadsheet();
     ajouter_(ss, ONGLETS.TOUS, ligne);
     ajouter_(ss, STATUT_VERS_ONGLET[statut], ligne);
-    if (jour1 === 'Oui') ajouter_(ss, ONGLETS.JOUR1, ligne);
-    if (jour2 === 'Oui') ajouter_(ss, ONGLETS.JOUR2, ligne);
     if (question) {
       ajouter_(ss, ONGLETS.QUESTIONS,
         [maintenant, question, anonyme === 'Oui' ? 'Anonyme' : nom, statut, false]);
@@ -119,8 +113,7 @@ function admin_(p) {
 
   var inscrits = lire(ONGLETS.TOUS).filter(function (r) { return r[1]; }).map(function (r) {
     return { date: dateIso(r[0]), nom: texte(r[1]), telephone: texte(r[2]), email: texte(r[3]),
-             statut: r[4], jour1: r[5] === 'Oui', jour2: r[6] === 'Oui',
-             question: texte(r[7]), anonyme: r[8] !== 'Non' };
+             statut: r[4], question: texte(r[5]), anonyme: r[6] !== 'Non' };
   });
   var questions = lire(ONGLETS.QUESTIONS).filter(function (r) { return r[1]; }).map(function (r) {
     return { date: dateIso(r[0]), question: texte(r[1]), auteur: texte(r[2]), statut: r[3], traitee: r[4] === true };
@@ -154,8 +147,8 @@ function installer() {
   ss.setSpreadsheetLocale('fr_FR');
   ss.setSpreadsheetTimeZone('Africa/Douala');
 
-  [ONGLETS.TOUS, ONGLETS.CELIB, ONGLETS.FIANCES, ONGLETS.JEUNES, ONGLETS.JOUR1, ONGLETS.JOUR2]
-    .forEach(function (nom) { preparer_(ss, nom, ENTETES, [150, 200, 130, 200, 110, 110, 110, 320, 90]); });
+  [ONGLETS.TOUS, ONGLETS.CELIB, ONGLETS.FIANCES, ONGLETS.JEUNES]
+    .forEach(function (nom) { preparer_(ss, nom, ENTETES, [150, 200, 130, 200, 110, 320, 90]); });
   preparer_(ss, ONGLETS.QUESTIONS, ENTETES_QUESTIONS, [150, 480, 180, 110, 90]);
 
   // Tableau de bord
@@ -170,17 +163,13 @@ function installer() {
     ['Fiancé(e)s', '=COUNTIF(' + T + 'E2:E,"Fiancé(e)")'],
     ['Jeunes', '=COUNTIF(' + T + 'E2:E,"Jeune")'],
     ['', ''],
-    ['Inscrits Jour 1 (Séminaire, ven. 11 déc.)', '=COUNTIF(' + T + 'F2:F,"Oui")'],
-    ['Inscrits Jour 2 (Talk-show, sam. 12 déc.)', '=COUNTIF(' + T + 'G2:G,"Oui")'],
-    ['Inscrits aux deux soirées', '=COUNTIFS(' + T + 'F2:F,"Oui",' + T + 'G2:G,"Oui")'],
-    ['', ''],
     ['Questions reçues pour les couples', "=COUNTA('" + ONGLETS.QUESTIONS + "'!B2:B)"],
     ['Questions déjà traitées', "=COUNTIF('" + ONGLETS.QUESTIONS + "'!E2:E,TRUE)"]
   ];
   b.getRange(1, 1, donnees.length, 2).setValues(donnees);
   b.getRange('A1').setFontSize(16).setFontWeight('bold').setFontColor('#8a6a35');
-  b.getRange('A3:A13').setFontWeight('bold');
-  b.getRange('B3:B13').setFontSize(14).setFontColor('#2f7a3b').setFontWeight('bold').setHorizontalAlignment('center');
+  b.getRange('A3:A9').setFontWeight('bold');
+  b.getRange('B3:B9').setFontSize(14).setFontColor('#2f7a3b').setFontWeight('bold').setHorizontalAlignment('center');
   b.setColumnWidth(1, 340); b.setColumnWidth(2, 120);
   b.setTabColor('#b08a4f');
 
